@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>מדריך גיבוי התמונות</title>
+<meta name="robots" content="noindex">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500&family=Noto+Sans+Hebrew:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#000000);--ink:light-dark(#1d1d1f,#f5f5f7);--mute:light-dark(#6e6e73,#a1a1a6);--card:light-dark(#f5f5f7,#1c1c1e);--line:light-dark(#d2d2d7,#38383a);--blue:light-dark(#0071e3,#2997ff);--green:#34c759;--warn:light-dark(#fff4e5,#2a2010);--warnink:light-dark(#8a4b00,#ffb340)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Google Sans","Noto Sans Hebrew",system-ui,-apple-system,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+main{max-width:680px;margin:0 auto;padding:40px 20px 64px}
+h1{font-size:40px;line-height:1.1;font-weight:500;letter-spacing:-.5px;margin:6px 0 12px}
+h2{font-size:26px;line-height:1.2;font-weight:500;margin:0}
+.eyebrow{color:var(--blue);font-size:15px;font-weight:500}
+.lead{color:var(--mute);font-size:18px;margin:0 0 28px}
+.track{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:40px}
+.track a{display:block;background:var(--card);border-radius:18px;padding:16px 14px;color:var(--ink);text-decoration:none}
+.track b{display:flex;width:34px;height:34px;border-radius:50%;background:var(--blue);color:#fff;align-items:center;justify-content:center;font-weight:500;font-size:16px;margin-bottom:10px}
+.track span{display:block;font-weight:500;font-size:16px;line-height:1.3}
+.track small{color:var(--mute);font-size:13px}
+section.step{border-top:1px solid var(--line);padding:36px 0 8px}
+.head{display:flex;gap:14px;align-items:center;margin-bottom:6px}
+.num{flex:none;width:44px;height:44px;border-radius:50%;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:500}
+.why{color:var(--mute);margin:8px 0 18px}
+ol{list-style:none;padding:0;margin:0;counter-reset:s}
+ol li{counter-increment:s;position:relative;padding:12px 44px 12px 0;border-bottom:1px solid var(--line)}
+ol li:last-child{border-bottom:0}
+ol li::before{content:counter(s);position:absolute;right:0;top:12px;width:28px;height:28px;border-radius:50%;background:var(--card);color:var(--ink);font-size:14px;font-weight:500;display:flex;align-items:center;justify-content:center}
+.link{display:flex;gap:10px;align-items:center;background:var(--card);border-radius:14px;padding:12px 14px;margin-top:10px;direction:ltr}
+.link code{flex:1;font:500 17px/1.3 "Google Sans",system-ui,sans-serif;color:var(--blue);overflow-wrap:anywhere}
+.link button{flex:none;font:inherit;font-size:15px;border:0;border-radius:10px;background:var(--blue);color:#fff;padding:10px 16px;min-height:44px;cursor:pointer}
+.store{display:inline-block;margin-top:10px;background:var(--ink);color:var(--bg);text-decoration:none;border-radius:12px;padding:10px 18px;font-size:15px;font-weight:500}
+.note{background:var(--warn);color:var(--warnink);border-radius:14px;padding:14px 16px;margin-top:16px;font-size:15px}
+.done{display:flex;gap:12px;align-items:center;background:var(--card);border-radius:14px;padding:14px 16px;margin-top:16px;font-size:15px}
+.done i{flex:none;width:28px;height:28px;border-radius:50%;background:var(--green);color:#fff;font-style:normal;display:flex;align-items:center;justify-content:center;font-size:15px}
+details{border-top:1px solid var(--line);padding:16px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:500;list-style:none}
+summary::after{content:"+";float:left;color:var(--mute);font-size:20px;line-height:1}
+details[open] summary::after{content:"−"}
+details p{color:var(--mute);margin:10px 0 0}
+.faq{margin-top:44px}
+.faq h2{margin-bottom:8px}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+@media(max-width:520px){h1{font-size:32px}.track span{font-size:14px}.track small{display:none}}
+</style>
+</head>
+<body>
+<main>
+<div class="eyebrow">גיבוי התמונות של המשפחה</div>
+<h1 id="hello">שלום!</h1>
+<p class="lead">שלושה שלבים, בערך 15 דקות, פעם אחת. אחרי זה הכל עובד לבד. שום דבר לא נמחק מה-iCloud שלך.</p>
+
+<nav class="track">
+<a href="#tailscale"><b>1</b><span>חיבור לבית</span><small>Tailscale</small></a>
+<a href="#icloud"><b>2</b><span>חיבור iCloud</span><small>הדף האישי שלך</small></a>
+<a href="#app"><b>3</b><span>אפליקציית התמונות</span><small>HomeRoll</small></a>
+</nav>
+
+<section class="step" id="tailscale">
+<div class="head"><div class="num">1</div><h2>חיבור לבית</h2></div>
+<p class="why">אפליקציה בשם Tailscale יוצרת חיבור פרטי ומאובטח בין הטלפון שלך לשרת שבבית, מכל מקום בעולם. בלעדיה שום קישור לא ייפתח.</p>
+<ol>
+<li>פתח את <b>קישור ההזמנה</b> שקיבלת בוואטסאפ, ואשר אותו.</li>
+<li>התקן את האפליקציה Tailscale:<br><a class="store" href="https://apps.apple.com/app/tailscale/id1470499037">להורדה מה-App Store</a></li>
+<li>פתח אותה והיכנס עם <b>Google</b> או <b>Apple</b>, עם אותו חשבון שבחרת בהזמנה.</li>
+<li>האייפון ישאל אם להוסיף הגדרת VPN. לחץ <b>אפשר</b>.</li>
+<li>ודא שהמתג למעלה באפליקציה <b>ירוק</b>.</li>
+</ol>
+<div class="done"><i>✓</i>מומלץ: בהגדרות של Tailscale הפעל את "VPN On Demand", ככה הוא נשאר מחובר תמיד.</div>
+</section>
+
+<section class="step" id="icloud">
+<div class="head"><div class="num">2</div><h2>חיבור iCloud</h2></div>
+<p class="why">כאן השרת מקבל אישור להעתיק את התמונות שלך מ-iCloud. רק אתה יכול לפתוח את הדף הזה.</p>
+<ol>
+<li>פתח בספארי את הדף האישי שלך:<div class="note" id="noport" hidden>חסר המספר האישי שלך. פתח את המדריך מהקישור האישי שקיבלת בוואטסאפ.</div>
+<div class="link"><code id="mylink">http://nas:&lt;מספר&gt;</code><button data-copy="mylink">העתק</button></div>
+</li>
+<li>בדוק שהאימייל של חשבון האפל נכון, והקלד את <b>סיסמת האפל</b> שלך.</li>
+<li>באייפון תקפוץ הודעה מאפל. לחץ <b>אפשר</b>, ויופיע קוד של 6 ספרות. <b>תזכור אותו או תכתוב אותו לפני שסוגרים את ההודעה</b>, כי אחרי זה הוא נעלם. אחר כך הקלד אותו בדף.</li>
+<li>מופיע וי ירוק ו<b>"זהו, סיימת"</b>. אפשר לסגור.</li>
+</ol>
+<div class="done"><i>✓</i>הסיסמה לא נשמרת בשום מקום. התמונות יורדות לבד, וזה יכול לקחת כמה ימים.</div>
+</section>
+
+<section class="step" id="app">
+<div class="head"><div class="num">3</div><h2>אפליקציית התמונות</h2></div>
+<p class="why">HomeRoll נראית ומרגישה כמו אפליקציית התמונות של האייפון, אבל מציגה את התמונות מהשרת שבבית.</p>
+<ol>
+<li>את האפליקציה מתקינים לך בחיבור בכבל למחשב. אם היא עוד לא במסך הבית שלך, כתוב למי ששלח לך את הקישור.</li>
+<li>פתח את HomeRoll. בשדה הראשון (Server) הקלד:
+<div class="link"><code id="srv">http://nas:2283</code><button data-copy="srv">העתק</button></div>
+</li>
+<li>הקלד את <b>האימייל</b> ו<b>הסיסמה</b> שקיבלת בוואטסאפ, ולחץ <b>Sign In</b>.</li>
+<li>אם האפליקציה שואלת על גיבוי (Back Up Photos to Your Server?), לחץ <b>Not Now</b> או <b>Later</b>.</li>
+</ol>
+<div class="note"><b>לעולם אל תלחץ על Free Up Space.</b> הכפתור הזה מוחק תמונות מהאייפון, וכל מה שנמחק מהאייפון נמחק גם מ-iCloud.</div>
+<div class="note">אל תפעיל גיבוי מהטלפון (Turn On Backup). התמונות כבר מגיעות מ-iCloud, וגיבוי נוסף יכפיל אותן.</div>
+<div class="done"><i>✓</i>האפליקציה באנגלית. היא עובדת עד נובמבר 2027, ולפני כן היא מתחדשת.</div>
+</section>
+
+<div class="faq">
+<h2>שאלות</h2>
+<details><summary>הקישור לא נפתח</summary><p>ודא ש-Tailscale ירוק. אם עדיין לא, נסה את אותה כתובת עם מספרים במקום המילה nas: <span id="iplink" dir="ltr">http://100.104.226.42:&lt;מספר&gt;</span></p></details>
+<details><summary>HomeRoll לא מתחברת</summary><p>ודא ש-Tailscale ירוק. אם עדיין לא, בכתובת השרת נסה <span dir="ltr">http://100.104.226.42:2283</span></p></details>
+<details><summary>HomeRoll הפסיקה להיפתח</summary><p>שלח צילום מסך למי ששלח לך את הקישור. כנראה צריך לחדש את החתימה שלה.</p></details>
+<details><summary>מה קורה בעוד חודשיים?</summary><p>אפל מבקשת להתחבר מחדש בערך כל חודשיים. תקבל תזכורת, פותחים שוב את הדף האישי משלב 2, ומקלידים סיסמה וקוד. דקה אחת.</p></details>
+<details><summary>מי רואה את התמונות שלי?</summary><p>רק אתה. כל אחד במשפחה רואה רק את התמונות שלו. אלבום משותף קורה רק אם מישהו בוחר לשתף אותו.</p></details>
+<details><summary>משהו נמחק מה-iCloud?</summary><p>לא. השרת רק מעתיק. ה-iCloud והאייפון נשארים בדיוק כמו שהם.</p></details>
+<details><summary>נתקעתי</summary><p>צלם מסך ושלח בוואטסאפ למי ששלח לך את הקישור.</p></details>
+</div>
+</main>
+<script>
+{
+const apply=()=>{
+  const q=new URLSearchParams(location.hash.slice(1));
+  const port=/^808[1-9]$/.test(q.get("p")||"")?q.get("p"):"";
+  const n=(q.get("n")||"").slice(0,20);
+  document.getElementById("hello").textContent=n?"שלום "+n+"!":"שלום!";
+  document.getElementById("noport").hidden=!!port;
+  document.getElementById("mylink").textContent="http://nas:"+(port||"<מספר>");
+  document.getElementById("iplink").textContent="http://100.104.226.42:"+(port||"<מספר>");
+};
+apply();
+addEventListener("hashchange",apply);
+document.querySelectorAll("[data-copy]").forEach(b=>b.addEventListener("click",async()=>{
+  const t=document.getElementById(b.dataset.copy).textContent;
+  try{await navigator.clipboard.writeText(t);b.textContent="הועתק ✓";setTimeout(()=>b.textContent="העתק",1500);}catch(e){b.textContent="לחץ ארוכות להעתקה";}
+}));
+}
+</script>
+</body>
+</html>
