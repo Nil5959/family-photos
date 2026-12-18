@@ -66,7 +66,8 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var
 <div class="head"><div class="num">1</div><h2>חיבור לבית</h2></div>
 <p class="why">אפליקציה בשם Tailscale יוצרת חיבור פרטי ומאובטח בין הטלפון שלך לשרת שבבית, מכל מקום בעולם. בלעדיה שום קישור לא ייפתח.</p>
 <ol>
-<li>פתח את <b>קישור ההזמנה</b> שקיבלת בוואטסאפ, ואשר אותו.</li>
+<li id="inv-yes" hidden>לחץ כאן כדי להצטרף לרשת של הבית, ואשר:<br><a class="store" id="invlink" href="#">להצטרפות לרשת של הבית</a></li>
+<li id="inv-no">פתח את <b>קישור ההזמנה</b> שקיבלת בוואטסאפ, ואשר אותו.</li>
 <li>התקן את האפליקציה Tailscale:<br><a class="store" href="https://apps.apple.com/app/tailscale/id1470499037">להורדה מה-App Store</a></li>
 <li>פתח אותה והיכנס עם <b>Google</b> או <b>Apple</b>, עם אותו חשבון שבחרת בהזמנה.</li>
 <li>האייפון ישאל אם להוסיף הגדרת VPN. לחץ <b>אפשר</b>.</li>
@@ -124,6 +125,10 @@ const apply=()=>{
   const n=(q.get("n")||"").slice(0,20);
   document.getElementById("hello").textContent=n?"שלום "+n+"!":"שלום!";
   document.getElementById("noport").hidden=!!port;
+  const t=/^[A-Za-z0-9]{10,40}$/.test(q.get("t")||"")?q.get("t"):"";
+  document.getElementById("inv-yes").hidden=!t;
+  document.getElementById("inv-no").hidden=!!t;
+  if(t)document.getElementById("invlink").href="https://login.tailscale.com/uinv/"+t;
   document.getElementById("mylink").textContent="http://nas:"+(port||"<מספר>");
   document.getElementById("iplink").textContent="http://100.104.226.42:"+(port||"<מספר>");
 };
